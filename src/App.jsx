@@ -187,14 +187,6 @@ function App() {
             长休息
           </button>
         </div>
-
-        {/* Progress Dots */}
-        <div className="flex gap-2">
-          <span className="w-2 h-2 rounded-full bg-red-500"></span>
-          <span className="w-2 h-2 rounded-full bg-red-500"></span>
-          <span className="w-2 h-2 rounded-full bg-white/30"></span>
-          <span className="w-2 h-2 rounded-full bg-white/30"></span>
-        </div>
       </main>
     </div>
   )
